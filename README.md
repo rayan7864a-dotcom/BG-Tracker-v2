@@ -2,9 +2,13 @@
 
 Private distribution repository for BG Tracker test builds.
 
-## Android
+## App preview
 
-Download and install [`BG-Tracker-v2.apk`](BG-Tracker-v2.apk) on an Android device. Android may ask you to allow installation from your browser or file manager.
+[Open the BG Tracker Base44 editor preview](https://app.base44.com/apps/6b33c1911ce4cea53eecb1b6/editor/preview). Access may depend on your Base44 account permissions.
+
+## Android — v2.0.0
+
+Download the [BG-Tracker-v2.0.0 APK from the GitHub release](https://github.com/rayan7864a-dotcom/BG-Tracker-v2/releases/tag/v2.0.0), or download [`BG-Tracker-v2.apk`](BG-Tracker-v2.apk) from this repository. Android may ask you to allow installation from your browser or file manager.
 
 ## iPhone / iOS
 
